@@ -4,10 +4,10 @@
 
 <br/>
 
-![Engenharia da Computação](https://img.shields.io/badge/Engenharia_da_Computa%C3%A7%C3%A3o-UCP-0f766e?style=flat-square)
-![5º período](https://img.shields.io/badge/5%C2%BA_per%C3%ADodo-CR_8%2C08-155e75?style=flat-square)
-![Foco](https://img.shields.io/badge/Foco-Back--end_%26_Full_Stack-0d9488?style=flat-square)
-![Objetivo](https://img.shields.io/badge/Buscando-Est%C3%A1gio_em_Desenvolvimento-0891b2?style=flat-square)
+![Engenharia da Computação](https://img.shields.io/badge/Engenharia_da_Computa%C3%A7%C3%A3o-UCP-7c3aed?style=flat-square)
+![5º período](https://img.shields.io/badge/5%C2%BA_per%C3%ADodo-CR_8%2C08-6d28d9?style=flat-square)
+![Foco](https://img.shields.io/badge/Foco-Back--end_%26_Full_Stack-8b5cf6?style=flat-square)
+![Objetivo](https://img.shields.io/badge/Buscando-Est%C3%A1gio_em_Desenvolvimento-a855f7?style=flat-square)
 
 [![E-mail](https://img.shields.io/badge/E--mail-eloisa.cavalaro%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:eloisa.cavalaro@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-eloisacavalaro-181717?style=flat-square&logo=github)](https://github.com/eloisacavalaro)
@@ -62,14 +62,14 @@ Meu foco é **desenvolvimento back-end e full stack**, com APIs REST, autentica�
     <td width="50%">
       <a href="https://github.com/eloisacavalaro/authentic"><img src="assets/projeto-authentic.svg" alt="AUTHENTIC — E-commerce Full Stack" width="100%" /></a>
       <p align="center">
-        <a href="https://authentic-f8nd.onrender.com"><img src="https://img.shields.io/badge/Ver_projeto_online-0f766e?style=for-the-badge" alt="Ver projeto online" /></a>
+        <a href="https://authentic-f8nd.onrender.com"><img src="https://img.shields.io/badge/Ver_projeto_online-7c3aed?style=for-the-badge" alt="Ver projeto online" /></a>
         <a href="https://github.com/eloisacavalaro/authentic"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-181717?style=for-the-badge&logo=github" alt="Ver código" /></a>
       </p>
     </td>
     <td width="50%">
       <a href="https://github.com/eloisacavalaro/martins-atelie"><img src="assets/projeto-martins.svg" alt="Martins Ateliê — Sistema Web Full Stack" width="100%" /></a>
       <p align="center">
-        <a href="https://martins-atelie.onrender.com"><img src="https://img.shields.io/badge/Ver_projeto_online-0f766e?style=for-the-badge" alt="Ver projeto online" /></a>
+        <a href="https://martins-atelie.onrender.com"><img src="https://img.shields.io/badge/Ver_projeto_online-7c3aed?style=for-the-badge" alt="Ver projeto online" /></a>
         <a href="https://github.com/eloisacavalaro/martins-atelie"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-181717?style=for-the-badge&logo=github" alt="Ver código" /></a>
       </p>
     </td>

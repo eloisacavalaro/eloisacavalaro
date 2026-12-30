@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340">
   <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#0a2233"/><stop offset="1" stop-color="#0d3b3b"/></linearGradient></defs>
+    <stop offset="0" stop-color="#1b0b33"/><stop offset="1" stop-color="#2e1065"/></linearGradient></defs>
   <rect width="600" height="340" rx="18" fill="url(#bg)"/>
-  <rect x="1" y="1" width="598" height="338" rx="18" fill="none" stroke="#155e63" stroke-width="2"/>
-  <text x="36" y="46" font-family="Consolas, monospace" font-size="15" letter-spacing="3" fill="#67e8f9">PROJETO / 02</text>
-  <g transform="translate(468,58)"><path d="M60 8 a10 10 0 1 1 10 10" fill="none" stroke="#38bdf8" stroke-width="6" stroke-linecap="round"/><path d="M60 28 L18 52 L44 66 L30 104 h60 L76 66 L102 52 Z" fill="none" stroke="#2dd4bf" stroke-width="6" stroke-linejoin="round"/></g>
-  <text x="36" y="150" font-family="'Segoe UI', Arial, sans-serif" font-size="34" font-weight="800" fill="#f0fdfa">Martins Ateliê</text>
-  <text x="36" y="182" font-family="'Segoe UI', Arial, sans-serif" font-size="16" letter-spacing="2" fill="#5eead4">SISTEMA WEB · NEGÓCIO REAL</text>
-  <text x="36" y="218" font-family="'Segoe UI', Arial, sans-serif" font-size="17" fill="#cffafe">Vitrine pública e gestão de clientes, agendamentos,</text>
-  <text x="36" y="243" font-family="'Segoe UI', Arial, sans-serif" font-size="17" fill="#cffafe">aluguéis e pagamentos de uma loja de vestuário.</text>
-  <rect x="36" y="262" width="85" height="30" rx="15" fill="none" stroke="#2dd4bf" stroke-width="1.4"/><text x="78.5" y="282" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#5eead4">NODE.JS</text><rect x="133" y="262" width="85" height="30" rx="15" fill="none" stroke="#2dd4bf" stroke-width="1.4"/><text x="175.5" y="282" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#5eead4">EXPRESS</text><rect x="230" y="262" width="112" height="30" rx="15" fill="none" stroke="#2dd4bf" stroke-width="1.4"/><text x="286.0" y="282" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#5eead4">POSTGRESQL</text>
+  <rect x="1" y="1" width="598" height="338" rx="18" fill="none" stroke="#4c1d95" stroke-width="2"/>
+  <text x="36" y="46" font-family="Consolas, monospace" font-size="15" letter-spacing="3" fill="#c4b5fd">PROJETO / 02</text>
+  <g transform="translate(468,58)"><path d="M60 8 a10 10 0 1 1 10 10" fill="none" stroke="#e879f9" stroke-width="6" stroke-linecap="round"/><path d="M60 28 L18 52 L44 66 L30 104 h60 L76 66 L102 52 Z" fill="none" stroke="#a78bfa" stroke-width="6" stroke-linejoin="round"/></g>
+  <text x="36" y="150" font-family="'Segoe UI', Arial, sans-serif" font-size="34" font-weight="800" fill="#faf5ff">Martins Ateliê</text>
+  <text x="36" y="182" font-family="'Segoe UI', Arial, sans-serif" font-size="16" letter-spacing="2" fill="#c4b5fd">SISTEMA WEB · NEGÓCIO REAL</text>
+  <text x="36" y="218" font-family="'Segoe UI', Arial, sans-serif" font-size="17" fill="#ede9fe">Vitrine pública e gestão de clientes, agendamentos,</text>
+  <text x="36" y="243" font-family="'Segoe UI', Arial, sans-serif" font-size="17" fill="#ede9fe">aluguéis e pagamentos de uma loja de vestuário.</text>
+  <rect x="36" y="262" width="85" height="30" rx="15" fill="none" stroke="#a78bfa" stroke-width="1.4"/><text x="78.5" y="282" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#c4b5fd">NODE.JS</text><rect x="133" y="262" width="85" height="30" rx="15" fill="none" stroke="#a78bfa" stroke-width="1.4"/><text x="175.5" y="282" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#c4b5fd">EXPRESS</text><rect x="230" y="262" width="112" height="30" rx="15" fill="none" stroke="#a78bfa" stroke-width="1.4"/><text x="286.0" y="282" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#c4b5fd">POSTGRESQL</text>
 </svg>
