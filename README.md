@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Eloisa Cavalaro — Engenharia da Computação · Full Stack" width="100%" />
+<img src="assets/banner-roxo.svg" alt="Eloisa Cavalaro — Engenharia da Computação · Full Stack" width="100%" />
 
 <br/>
 
@@ -60,14 +60,14 @@ Meu foco é **desenvolvimento back-end e full stack**, com APIs REST, autentica�
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/eloisacavalaro/authentic"><img src="assets/projeto-authentic.svg" alt="AUTHENTIC — E-commerce Full Stack" width="100%" /></a>
+      <a href="https://github.com/eloisacavalaro/authentic"><img src="assets/projeto-authentic-roxo.svg" alt="AUTHENTIC — E-commerce Full Stack" width="100%" /></a>
       <p align="center">
         <a href="https://authentic-f8nd.onrender.com"><img src="https://img.shields.io/badge/Ver_projeto_online-7c3aed?style=for-the-badge" alt="Ver projeto online" /></a>
         <a href="https://github.com/eloisacavalaro/authentic"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-181717?style=for-the-badge&logo=github" alt="Ver código" /></a>
       </p>
     </td>
     <td width="50%">
-      <a href="https://github.com/eloisacavalaro/martins-atelie"><img src="assets/projeto-martins.svg" alt="Martins Ateliê — Sistema Web Full Stack" width="100%" /></a>
+      <a href="https://github.com/eloisacavalaro/martins-atelie"><img src="assets/projeto-martins-roxo.svg" alt="Martins Ateliê — Sistema Web Full Stack" width="100%" /></a>
       <p align="center">
         <a href="https://martins-atelie.onrender.com"><img src="https://img.shields.io/badge/Ver_projeto_online-7c3aed?style=for-the-badge" alt="Ver projeto online" /></a>
         <a href="https://github.com/eloisacavalaro/martins-atelie"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-181717?style=for-the-badge&logo=github" alt="Ver código" /></a>
@@ -78,7 +78,7 @@ Meu foco é **desenvolvimento back-end e full stack**, com APIs REST, autentica�
 
 <div align="center">
 
-<a href="https://github.com/eloisacavalaro/api_crud"><img src="assets/projeto-api.svg" alt="API Bancária — REST com Spring Boot" width="49%" /></a>
+<a href="https://github.com/eloisacavalaro/api_crud"><img src="assets/projeto-api-roxo.svg" alt="API Bancária — REST com Spring Boot" width="49%" /></a>
 
 <a href="https://github.com/eloisacavalaro/api_crud"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-181717?style=for-the-badge&logo=github" alt="Ver código" /></a>
 

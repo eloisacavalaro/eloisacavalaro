@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#1b0b33"/><stop offset="1" stop-color="#2e1065"/></linearGradient></defs>
+  <rect width="600" height="340" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="598" height="338" rx="18" fill="none" stroke="#4c1d95" stroke-width="2"/>
+  <text x="36" y="46" font-family="Consolas, monospace" font-size="15" letter-spacing="3" fill="#c4b5fd">PROJETO / 01</text>
+  <g transform="translate(468,58)"><path d="M18 34 L28 96 a6 6 0 0 0 6 5 h52 a6 6 0 0 0 6-5 L102 34 Z" fill="none" stroke="#a78bfa" stroke-width="6" stroke-linejoin="round"/><path d="M42 34 v-8 a18 18 0 0 1 36 0 v8" fill="none" stroke="#e879f9" stroke-width="6" stroke-linecap="round"/></g>
+  <text x="36" y="150" font-family="'Segoe UI', Arial, sans-serif" font-size="34" font-weight="800" fill="#faf5ff">AUTHENTIC</text>
+  <text x="36" y="182" font-family="'Segoe UI', Arial, sans-serif" font-size="16" letter-spacing="2" fill="#c4b5fd">E-COMMERCE · NEGÓCIO REAL</text>
+  <text x="36" y="218" font-family="'Segoe UI', Arial, sans-serif" font-size="17" fill="#ede9fe">Loja virtual completa: catálogo, carrinho, pedidos,</text>
+  <text x="36" y="243" font-family="'Segoe UI', Arial, sans-serif" font-size="17" fill="#ede9fe">pagamentos e painel financeiro administrativo.</text>
+  <rect x="36" y="262" width="85" height="30" rx="15" fill="none" stroke="#a78bfa" stroke-width="1.4"/><text x="78.5" y="282" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#c4b5fd">NODE.JS</text><rect x="133" y="262" width="85" height="30" rx="15" fill="none" stroke="#a78bfa" stroke-width="1.4"/><text x="175.5" y="282" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#c4b5fd">EXPRESS</text><rect x="230" y="262" width="112" height="30" rx="15" fill="none" stroke="#a78bfa" stroke-width="1.4"/><text x="286.0" y="282" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#c4b5fd">POSTGRESQL</text><rect x="354" y="262" width="49" height="30" rx="15" fill="none" stroke="#a78bfa" stroke-width="1.4"/><text x="378.5" y="282" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#c4b5fd">JWT</text>
+</svg>
