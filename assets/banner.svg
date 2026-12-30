@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081826"/><stop offset="0.55" stop-color="#0b2e3d"/><stop offset="1" stop-color="#0f4c4c"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <!-- grade de pontos -->
+  <g fill="#2dd4bf" opacity="0.18">
+    <circle cx="60" cy="40" r="2.2"/><circle cx="60" cy="84" r="2.2"/><circle cx="60" cy="128" r="2.2"/><circle cx="104" cy="40" r="2.2"/><circle cx="104" cy="84" r="2.2"/><circle cx="104" cy="128" r="2.2"/><circle cx="148" cy="40" r="2.2"/><circle cx="148" cy="84" r="2.2"/><circle cx="148" cy="128" r="2.2"/><circle cx="192" cy="40" r="2.2"/><circle cx="192" cy="84" r="2.2"/><circle cx="192" cy="128" r="2.2"/><circle cx="236" cy="40" r="2.2"/><circle cx="236" cy="84" r="2.2"/><circle cx="236" cy="128" r="2.2"/><circle cx="280" cy="40" r="2.2"/><circle cx="280" cy="84" r="2.2"/><circle cx="280" cy="128" r="2.2"/>
+    <circle cx="940" cy="250" r="2.2"/><circle cx="940" cy="294" r="2.2"/><circle cx="984" cy="250" r="2.2"/><circle cx="984" cy="294" r="2.2"/><circle cx="1028" cy="250" r="2.2"/><circle cx="1028" cy="294" r="2.2"/><circle cx="1072" cy="250" r="2.2"/><circle cx="1072" cy="294" r="2.2"/><circle cx="1116" cy="250" r="2.2"/><circle cx="1116" cy="294" r="2.2"/><circle cx="1160" cy="250" r="2.2"/><circle cx="1160" cy="294" r="2.2"/>
+  </g>
+  <!-- circuito -->
+  <g stroke="#2dd4bf" stroke-width="2" fill="none" opacity="0.45">
+    <path d="M880 70 H990 V130 H1080"/><path d="M850 300 H950 V240 H1060"/>
+    <circle cx="880" cy="70" r="5" fill="#2dd4bf"/><circle cx="1080" cy="130" r="5" fill="#38bdf8"/>
+    <circle cx="850" cy="300" r="5" fill="#38bdf8"/><circle cx="1060" cy="240" r="5" fill="#2dd4bf"/>
+  </g>
+  <text x="600" y="86" text-anchor="middle" font-family="Consolas, monospace" font-size="21" fill="#5eead4">&gt; hello_world()</text>
+  <text x="592" y="152" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="3" fill="#f0fdfa">ELOISA</text>
+  <text x="612" y="152" text-anchor="start" font-family="'Segoe UI', Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="3" fill="url(#acc)">CAVALARO</text>
+  <text x="600" y="196" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="23" letter-spacing="5" fill="#a5f3fc">ENGENHARIA DA COMPUTAÇÃO · FULL STACK</text>
+  <rect x="430" y="222" width="340" height="3" rx="1.5" fill="url(#acc)"/>
+  <g font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600">
+    <rect x="330" y="252" width="150" height="38" rx="19" fill="#0f766e"/><text x="405" y="277" text-anchor="middle" fill="#ecfdf5">Java · Spring</text>
+    <rect x="495" y="252" width="170" height="38" rx="19" fill="#155e75"/><text x="580" y="277" text-anchor="middle" fill="#ecfeff">Node.js · Express</text>
+    <rect x="680" y="252" width="190" height="38" rx="19" fill="#164e63"/><text x="775" y="277" text-anchor="middle" fill="#ecfeff">PostgreSQL · JWT</text>
+  </g>
+  <text x="600" y="332" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="17" fill="#99f6e4">sistemas reais, publicados online — do banco de dados à interface</text>
+</svg>

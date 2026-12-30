@@ -1,73 +1,126 @@
-<h1 align="center">👩🏻‍💻 Eloisa Cavalaro</h1>
-
-<p align="center">
-  <strong>Engenharia da Computação | Desenvolvimento Full Stack</strong>
-</p>
-
-<p align="center">
-  Desenvolvo sistemas web completos — do banco de dados à interface —<br>
-  incluindo aplicações publicadas online para negócios reais.
-</p>
-
----
-
-## 👩🏻‍💻 Sobre mim
-
-🎓 Estudante de **Engenharia da Computação** na Universidade Católica de Petrópolis (UCP), no **5º período** (CR 8,08)
-💻 Foco em **desenvolvimento back-end e full stack**, com APIs REST e autenticação JWT
-🚀 Dois sistemas desenvolvidos de forma independente e **publicados online para negócios reais**
-📍 Areal, RJ
-💼 Buscando oportunidade de **estágio em desenvolvimento de software**
-
----
-
-## 🛠️ Linguagens e Tecnologias
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,js,nodejs,express,spring,postgres,html,css,git,github" />
+<img src="assets/banner.svg" alt="Eloisa Cavalaro — Engenharia da Computação · Full Stack" width="100%" />
+
+<br/>
+
+![Engenharia da Computação](https://img.shields.io/badge/Engenharia_da_Computa%C3%A7%C3%A3o-UCP-0f766e?style=flat-square)
+![5º período](https://img.shields.io/badge/5%C2%BA_per%C3%ADodo-CR_8%2C08-155e75?style=flat-square)
+![Foco](https://img.shields.io/badge/Foco-Back--end_%26_Full_Stack-0d9488?style=flat-square)
+![Objetivo](https://img.shields.io/badge/Buscando-Est%C3%A1gio_em_Desenvolvimento-0891b2?style=flat-square)
+
+[![E-mail](https://img.shields.io/badge/E--mail-eloisa.cavalaro%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:eloisa.cavalaro@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-eloisacavalaro-181717?style=flat-square&logo=github)](https://github.com/eloisacavalaro)
+![Areal, RJ](https://img.shields.io/badge/Areal-RJ-334155?style=flat-square&logo=googlemaps&logoColor=white)
 
 </div>
 
-<br>
+---
 
-<div align="center">
+## ✦ Sobre mim
 
-**Java • JavaScript • Node.js • Express • Spring Boot • PostgreSQL • HTML • CSS • Git • GitHub**
+Sou **Eloisa Cavalaro**, estudante de **Engenharia da Computação** na Universidade Católica de Petrópolis (UCP), atualmente no **5º período** (CR 8,08), morando em Areal, RJ.
 
-</div>
+Gosto de transformar problemas reais em software funcionando: desenvolvi de forma independente **dois sistemas publicados online para negócios reais** — um e-commerce completo e um sistema de gestão para uma loja de aluguel de vestuário — cuidando de tudo, do banco de dados à interface, do deploy ao painel administrativo.
+
+Meu foco é **desenvolvimento back-end e full stack**, com APIs REST, autenticação JWT e arquitetura em camadas. Busco uma oportunidade de **estágio em desenvolvimento de software** para contribuir com uma equipe e continuar evoluindo como desenvolvedora.
+
+---
+
+## 🛠️ Tech Stack
+
+### Linguagens
+
+<img src="https://skillicons.dev/icons?i=java,js" height="48" alt="Java e JavaScript" />
+
+**Java · JavaScript**
+
+### Back-end
+
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express" height="48" alt="Spring Boot, Node.js e Express" />
+
+**Spring Boot · Node.js · Express · APIs REST · Autenticação JWT · Arquitetura em camadas**
+
+### Front-end & Banco de dados
+
+<img src="https://skillicons.dev/icons?i=html,css,postgres" height="48" alt="HTML, CSS e PostgreSQL" />
+
+**HTML · CSS · PostgreSQL**
+
+### Ferramentas
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" height="48" alt="Git, GitHub, VS Code e Postman" />
+
+**Git · GitHub · VS Code · Postman**
 
 ---
 
 ## 🚀 Projetos em destaque
 
-### 🛍️ AUTHENTIC — E-commerce Full Stack
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/eloisacavalaro/authentic"><img src="assets/projeto-authentic.svg" alt="AUTHENTIC — E-commerce Full Stack" width="100%" /></a>
+      <p align="center">
+        <a href="https://authentic-f8nd.onrender.com"><img src="https://img.shields.io/badge/Ver_projeto_online-0f766e?style=for-the-badge" alt="Ver projeto online" /></a>
+        <a href="https://github.com/eloisacavalaro/authentic"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-181717?style=for-the-badge&logo=github" alt="Ver código" /></a>
+      </p>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/eloisacavalaro/martins-atelie"><img src="assets/projeto-martins.svg" alt="Martins Ateliê — Sistema Web Full Stack" width="100%" /></a>
+      <p align="center">
+        <a href="https://martins-atelie.onrender.com"><img src="https://img.shields.io/badge/Ver_projeto_online-0f766e?style=for-the-badge" alt="Ver projeto online" /></a>
+        <a href="https://github.com/eloisacavalaro/martins-atelie"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-181717?style=for-the-badge&logo=github" alt="Ver código" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-Loja virtual de um **negócio real de moda masculina**, desenvolvida e publicada de forma independente. Reúne a experiência de compra (catálogo, carrinho, pedidos e pagamentos via Mercado Pago) e um painel administrativo com acesso restrito para acompanhar faturamento, despesas, lucro e ticket médio, controlar compras e estoque e alertar sobre itens acabando.
+<div align="center">
 
-**Stack:** Node.js · Express · PostgreSQL · JWT · HTML · CSS · JavaScript
+<a href="https://github.com/eloisacavalaro/api_crud"><img src="assets/projeto-api.svg" alt="API Bancária — REST com Spring Boot" width="49%" /></a>
 
-🌐 [Ver projeto online](https://authentic-f8nd.onrender.com) · 💻 [Ver código](https://github.com/eloisacavalaro/authentic)
+<a href="https://github.com/eloisacavalaro/api_crud"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-181717?style=for-the-badge&logo=github" alt="Ver código" /></a>
 
----
+</div>
 
-### 👗 Martins Ateliê — Sistema Web Full Stack
+<details>
+<summary><strong>✦ AUTHENTIC — funcionalidades e destaques técnicos</strong></summary>
 
-Site e sistema de gestão de um **negócio real de aluguel de vestuário**. A vitrine pública apresenta as peças aos clientes, e o painel administrativo gerencia clientes, agendamentos, aluguéis, pagamentos e o acompanhamento financeiro da loja.
+<br/>
 
-**Stack:** Node.js · Express · PostgreSQL · HTML · CSS · JavaScript
+- Loja virtual de um negócio real de moda masculina, desenvolvida e publicada de forma independente
+- Área do cliente: cadastro e login com **JWT**, catálogo, carrinho, endereços, pedidos e pagamento via **Mercado Pago**
+- Painel administrativo com acesso restrito: produtos, upload de imagens, compras e estoque com alertas de itens acabando
+- Acompanhamento financeiro: faturamento, despesas, lucro e ticket médio
+- Segurança: bcrypt, Joi, Helmet, CORS e rate limit
 
-🌐 [Ver projeto online](https://martins-atelie.onrender.com) · 💻 [Ver código](https://github.com/eloisacavalaro/martins-atelie)
+</details>
 
----
+<details>
+<summary><strong>✦ Martins Ateliê — funcionalidades e destaques técnicos</strong></summary>
 
-### ☕ API Bancária — REST com Spring Boot
+<br/>
 
-API REST em **Java e Spring Boot** simulando um sistema bancário: clientes, contas, transações (depósito, saque, transferência e extrato), busca de endereço por CEP via ViaCEP e envio de e-mail no cadastro. Arquitetura em camadas (Controller, Service, Repository, DTO) com persistência em PostgreSQL via Spring Data JPA.
+- Site e sistema de gestão de um negócio real de aluguel de vestuário
+- Vitrine pública com peças organizadas por categoria e integração com WhatsApp
+- Painel administrativo: clientes, peças, agendamentos, aluguéis e pagamentos
+- Controle de despesas e acompanhamento financeiro da loja
 
-**Stack:** Java · Spring Boot · Spring Data JPA · PostgreSQL
+</details>
 
-💻 [Ver código](https://github.com/eloisacavalaro/api_crud)
+<details>
+<summary><strong>✦ API Bancária — funcionalidades e destaques técnicos</strong></summary>
+
+<br/>
+
+- API REST em **Java e Spring Boot** simulando um sistema bancário
+- Clientes (com delete lógico e DTOs), contas e transações: depósito, saque, transferência e extrato
+- Validação de saldo e regras de negócio na camada de serviço
+- Busca de endereço por CEP via **ViaCEP** e envio de e-mail no cadastro (Spring Mail)
+- Arquitetura em camadas: Controller → Service → Repository → DTO → Entity, com Spring Data JPA e PostgreSQL
+
+</details>
 
 ---
 
@@ -78,8 +131,6 @@ API REST em **Java e Spring Boot** simulando um sistema bancário: clientes, con
 [![E-mail](https://img.shields.io/badge/E--mail-eloisa.cavalaro%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eloisa.cavalaro@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-eloisacavalaro-181717?style=for-the-badge&logo=github)](https://github.com/eloisacavalaro)
 
-</div>
+<sub>💻 Sempre aprendendo, construindo e evoluindo como desenvolvedora.</sub>
 
-<p align="center">
-  💻 Sempre aprendendo, construindo e evoluindo como desenvolvedora.
-</p>
+</div>
